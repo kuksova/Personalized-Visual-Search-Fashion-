@@ -1,4 +1,4 @@
-# Personalized-Visual-Search-Fashion-
+# Personalized-Visual-Search-Fashion- (Ongoing)
 Goal: To help users find cloting items similar to those they have already purchased.
 
 Hypothesis: if rank items according to the user's taste ('taste vector') → the likelihood of purchase will increase.
@@ -13,3 +13,6 @@ Conclusion / next steps: multi-modal approach?
 | Taste-based | 0.17      | $36         |
 
 ARPU - average revenue per user. 
+
+Next step: CLIP+FAISS 
+Build system using CLIP-based embeddings and FAISS-like indexing.
